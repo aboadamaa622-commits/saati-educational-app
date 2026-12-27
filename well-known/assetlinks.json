@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.aboadamaa622_commits.twa",
+    "sha256_cert_fingerprints": ["B1:B6:3E:C7:C0:35:6F:91:2B:C1:58:4A:78:31:A0:B2:3A:7D:0C:2E:5E:89:BB:C8:4C:01:76:00:9B:34:7A:88"]
+  }
+}]
